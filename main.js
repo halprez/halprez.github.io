@@ -10,6 +10,7 @@ class PersonalSite {
             await i18n.load(i18n.locale);
             this.render(i18n.data);
             this.initEffects();
+            new ScrollFriction('.container > .site-window:first-child');
 
             i18n.onChange((data) => {
                 this.render(data);
@@ -160,9 +161,8 @@ class PersonalSite {
                         <header>
                         <div class="hero-text">
                         <h1 class="name">${personal.name}</h1>
-                        <p class="role">${personal.title}</p>
+                        <p class="role"><span class="role-text">${personal.title}${personal.currently ? ` — ${personal.currently}` : ''}</span></p>
                         </div>
-                        <div class="hero-photo"><img src="images/me-comfy.jpg" alt="${personal.name}" /></div>
                         </header>
                         <main>
                         <p class="bio">${personal.bio}</p>
@@ -188,6 +188,9 @@ class PersonalSite {
                             <a class="essays-link" href="https://autarqui.co/journal" target="_blank">${t('ui.essaysText')}</a>
                         </div>
                         </main>
+                        <a class="more-hint" href="#experience" aria-label="${t('ui.experience')}">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                        </a>
                     </section>
                 </div>
             </div>
@@ -321,7 +324,6 @@ class PersonalSite {
         this.initLangSwitcher();
         this.initGames();
         this.initDownloadCV();
-        this.initPhotoModal();
     }
 
     initFloatingMenu() {
@@ -479,37 +481,6 @@ class PersonalSite {
             e.preventDefault();
             this.generatePDF();
         });
-    }
-
-    initPhotoModal() {
-        const modal = document.getElementById('photo-modal');
-        if (!modal) return;
-        const modalImg = modal.querySelector('.photo-modal-img');
-        const photo = document.querySelector('.hero-photo img');
-
-        if (photo) {
-            photo.closest('.hero-photo').addEventListener('click', () => {
-                modalImg.src = photo.src;
-                modalImg.alt = photo.alt;
-                modal.classList.add('open');
-                modal.setAttribute('aria-hidden', 'false');
-                document.body.style.overflow = 'hidden';
-            });
-        }
-
-        if (!this._photoModalBound) {
-            this._photoModalBound = true;
-            const close = () => {
-                modal.classList.remove('open');
-                modal.setAttribute('aria-hidden', 'true');
-                document.body.style.overflow = '';
-            };
-            modal.querySelector('.photo-modal-close').addEventListener('click', close);
-            modal.addEventListener('click', (e) => { if (e.target === modal) close(); });
-            document.addEventListener('keydown', (e) => {
-                if (e.key === 'Escape' && modal.classList.contains('open')) close();
-            });
-        }
     }
 
     generatePDF() {
