@@ -212,6 +212,20 @@
   ],
   "projects": [
     {
+      "title": "codeflock",
+      "subtitle": "Agentes de c\u00f3digo en un pool de m\u00e1quinas",
+      "description": "Plano de control local-first para ejecutar agentes de c\u00f3digo en un pool din\u00e1mico de m\u00e1quinas.",
+      "tags": ["Go", "TypeScript", "Coding agents", "Distributed systems"],
+      "url": "https://autarquico.github.io/codeflock/"
+    },
+    {
+      "title": "supermgmt",
+      "subtitle": "Plano de control para infraestructura de desarrollo",
+      "description": "Plano de control local-first y desde terminal para infraestructura de desarrollo, con una interfaz MCP gobernada por pol\u00edticas para agentes de IA.",
+      "tags": ["Go", "MCP", "TUI", "Docker", "Proxmox"],
+      "url": "https://autarquico.github.io/supermgmt/"
+    },
+    {
       "title": "MCP - Servicio meteorol\u00f3gico para LLMs",
       "subtitle": "Incluye datasets hist\u00f3ricos de EUMETSAT + pron\u00f3sticos de GraphCast de Google vs AIFS del ECMWF (en desarrollo)",
       "description": "Servicio de datos meteorol\u00f3gicos que integra datos hist\u00f3ricos de sat\u00e9lite de EUMETSAT con pron\u00f3sticos de Google GraphCast y AIFS a trav\u00e9s del Model Context Protocol (MCP) para predicci\u00f3n meteorol\u00f3gica en modelos LLM",
@@ -241,6 +255,20 @@
       "description": "Aplicaci\u00f3n full-stack en <strong>React + TypeScript</strong> que predice retrasos de ferris interinsulares en Canarias. Ejecuta un modelo XGBoost en el cliente mediante ONNX Runtime Web (1,7 min de MAE), transmite posiciones AIS de buques en vivo por WebSocket con reconexi\u00f3n resiliente, y sirve el feed a trav\u00e9s de un Cloudflare Worker en el edge. Mapa interactivo MapLibre con 13 puertos, panel de an\u00e1lisis, cach\u00e9 en IndexedDB e interfaz biling\u00fce EN/ES.",
       "tags": ["React", "TypeScript"],
       "url": "https://github.com/halprez/canary-islands-maritime-traffic-analytics"
+    },
+    {
+      "title": "Omarchy Jukebox",
+      "subtitle": "Reproductor de m\u00fasica en la barra de Omarchy",
+      "description": "Plexamp, Spotify y Radio Atlas en la barra de Omarchy: elige la fuente, mira qu\u00e9 suena y controla la reproducci\u00f3n.",
+      "tags": ["QML", "Quickshell", "Hyprland", "Spotify", "Plexamp"],
+      "url": "https://github.com/halprez/omarchy-jukebox"
+    },
+    {
+      "title": "Omarchy Surfshark WireGuard",
+      "subtitle": "Control de VPN en la barra de Omarchy",
+      "description": "VPN de Surfshark sobre WireGuard en la barra de Omarchy: estado, cambio de servidor y monitor de tr\u00e1fico.",
+      "tags": ["QML", "Quickshell", "Hyprland", "WireGuard"],
+      "url": "https://github.com/halprez/omarchy-surfshark-wg"
     }
   ],
   "games": [

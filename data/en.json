@@ -212,6 +212,20 @@
   ],
   "projects": [
     {
+      "title": "codeflock",
+      "subtitle": "Coding agents across a pool of machines",
+      "description": "Local-first control plane for running coding agents across a dynamic pool of machines.",
+      "tags": ["Go", "TypeScript", "Coding agents", "Distributed systems"],
+      "url": "https://autarquico.github.io/codeflock/"
+    },
+    {
+      "title": "supermgmt",
+      "subtitle": "Control plane for developer infrastructure",
+      "description": "Local-first, terminal-first control plane for developer infrastructure, with a policy-controlled MCP interface for AI agents.",
+      "tags": ["Go", "MCP", "TUI", "Docker", "Proxmox"],
+      "url": "https://autarquico.github.io/supermgmt/"
+    },
+    {
       "title": "MCP - Weather Service for LLMs",
       "subtitle": "Includes historical EUMETSAT Datasets + Google's GraphCast AI vs ECMWF's AIFS Weather Forecasts (Still WIP)",
       "description": "Weather data service that integrates EUMETSAT historical satellite data with Google GraphCast and AIFS forecasts through the Model Context Protocol (MCP) for next weather prediction for LLM models",
@@ -241,6 +255,20 @@
       "description": "Full-stack <strong>React + TypeScript</strong> application predicting inter-island ferry delays across the Canary Islands. Runs an XGBoost model client-side via ONNX Runtime Web (1.7-min MAE), streams live AIS vessel positions over WebSocket with resilient reconnection, and proxies the feed through a Cloudflare Worker at the edge. Interactive MapLibre map with 13 ports, analytics dashboard, IndexedDB caching, and bilingual EN/ES interface.",
       "tags": ["React", "TypeScript"],
       "url": "https://github.com/halprez/canary-islands-maritime-traffic-analytics"
+    },
+    {
+      "title": "Omarchy Jukebox",
+      "subtitle": "Music player for the Omarchy bar",
+      "description": "Plexamp, Spotify and Radio Atlas in the Omarchy bar: pick a source, see what's playing, control playback.",
+      "tags": ["QML", "Quickshell", "Hyprland", "Spotify", "Plexamp"],
+      "url": "https://github.com/halprez/omarchy-jukebox"
+    },
+    {
+      "title": "Omarchy Surfshark WireGuard",
+      "subtitle": "VPN control for the Omarchy bar",
+      "description": "Surfshark VPN over WireGuard for the Omarchy bar: status, server switching, traffic monitor.",
+      "tags": ["QML", "Quickshell", "Hyprland", "WireGuard"],
+      "url": "https://github.com/halprez/omarchy-surfshark-wg"
     }
   ],
   "games": [
