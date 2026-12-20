@@ -34,7 +34,7 @@
     "@axe-core/playwright": "^4.8.2",
     "@lhci/cli": "^0.12.0",
     "@playwright/test": "^1.40.0",
-    "html-validate": "^8.7.4",
+    "html-validate": "^11.29.0",
     "opentype.js": "^2.0.0",
     "qrcode": "^1.5.4",
     "stylelint": "^15.11.0",
