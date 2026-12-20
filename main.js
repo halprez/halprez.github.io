@@ -164,7 +164,7 @@ class PersonalSite {
                         <p class="role"><span class="role-text">${personal.title}${personal.currently ? ` — ${personal.currently}` : ''}</span></p>
                         </div>
                         </header>
-                        <main>
+                        <div class="personal-main">
                         <p class="bio">${personal.bio}</p>
                         ${personal.contact ? `
                         <h2 class="contact-title">${t('ui.contact')}</h2>
@@ -187,7 +187,7 @@ class PersonalSite {
                             <h2 class="essays-title">${t('ui.essays')}</h2>
                             <a class="essays-link" href="https://autarqui.co/journal" target="_blank">${t('ui.essaysText')}</a>
                         </div>
-                        </main>
+                        </div>
                         <a class="more-hint" href="#experience" aria-label="${t('ui.experience')}">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
                         </a>
